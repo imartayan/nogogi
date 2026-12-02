@@ -4,6 +4,10 @@ All notable changes to NoGogi are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Updated Jetpack Compose (`2026.11.01`), CameraX (`1.7.0`), Android Gradle Plugin (`9.5.3`), Gradle (`9.9.3`), and Kotlin (`2.3.0`).
+- Raised `targetSdk` to 36 (Android 16) and `compileSdk` to 37.1.
+
 ## [1.0.0] - 2026-12-02
 
 ### Added
