@@ -4,6 +4,8 @@ All notable changes to NoGogi are documented in this file.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-02
+
 ### Added
 - Offline OCR for Korean and Japanese (bundled ML Kit models), with automatic recognition of English, French, German, and Spanish labels.
 - Optional one-time downloadable offline translation packs (`KR→EN` and `JP→EN`) with translation fallback checks.
