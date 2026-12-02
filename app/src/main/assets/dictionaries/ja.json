@@ -1,0 +1,1682 @@
+{
+  "script": "cjk",
+  "language": "ja",
+  "clause_starters": [
+    "本品製造工場では",
+    "本製品製造工場では",
+    "同一ラインで",
+    "同じ製造ライン"
+  ],
+  "facility_markers": [
+    "本品製造工場では",
+    "本製品製造工場では",
+    "同一ラインで",
+    "同じ製造ライン",
+    "同じラインで",
+    "同一の工場",
+    "同じ工場で",
+    "製造工場では",
+    "共通の設備",
+    "コンタミネーション",
+    "コンタミ"
+  ],
+  "safe_compounds": [
+    "大豆ミート",
+    "ソイミート",
+    "植物性ミート",
+    "代替肉",
+    "プラントベース",
+    "ビーガン",
+    "ヴィーガン",
+    "ベジタリアン",
+    "豆乳",
+    "オーツミルク",
+    "アーモンドミルク",
+    "ココナッツミルク",
+    "ココナッツクリーム",
+    "ライスミルク",
+    "植物性クリーム",
+    "植物性チーズ",
+    "植物性バター",
+    "植物性マヨ",
+    "ピーナッツバター",
+    "ココアバター",
+    "カカオバター",
+    "アーモンドバター",
+    "シアバター",
+    "昆布だし",
+    "昆布出汁",
+    "昆布エキス",
+    "こんぶだし",
+    "椎茸だし",
+    "しいたけだし",
+    "きのこだし",
+    "野菜だし",
+    "野菜ブイヨン",
+    "野菜コンソメ",
+    "精進だし",
+    "精進料理",
+    "魚沼",
+    "乳化剤",
+    "乳酸",
+    "乳酸菌",
+    "乳酸カルシウム",
+    "果肉",
+    "梅肉",
+    "すいか",
+    "スイカ",
+    "いかが",
+    "いかにも",
+    "たしかに",
+    "わずかに",
+    "静かに",
+    "豊かに",
+    "なめらかに",
+    "滑らかに",
+    "まろやかに",
+    "あけび",
+    "おさけ",
+    "取り出し",
+    "とりだし",
+    "飛び出し",
+    "引き出し",
+    "見出し",
+    "はみ出し",
+    "作り出し",
+    "生み出し",
+    "たい焼き",
+    "鯛焼き",
+    "かき氷",
+    "かき揚げ",
+    "おかき"
+  ],
+  "terms": [
+    {
+      "text": "豚肉",
+      "en": "Pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "牛肉",
+      "en": "Beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "鶏肉",
+      "en": "Chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "鳥肉",
+      "en": "Poultry / chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "羊肉",
+      "en": "Lamb / mutton",
+      "category": "MEAT"
+    },
+    {
+      "text": "馬肉",
+      "en": "Horse meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "鴨肉",
+      "en": "Duck meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "合鴨",
+      "en": "Duck meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "鹿肉",
+      "en": "Venison (deer meat)",
+      "category": "MEAT"
+    },
+    {
+      "text": "ひき肉",
+      "en": "Minced meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "挽肉",
+      "en": "Minced meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "挽き肉",
+      "en": "Minced meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "食肉",
+      "en": "Meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "精肉",
+      "en": "Butchered meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "畜肉",
+      "en": "Livestock meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "肉類",
+      "en": "Meat products",
+      "category": "MEAT"
+    },
+    {
+      "text": "ベーコン",
+      "en": "Bacon",
+      "category": "MEAT"
+    },
+    {
+      "text": "ハム",
+      "en": "Ham",
+      "category": "MEAT"
+    },
+    {
+      "text": "ソーセージ",
+      "en": "Sausage",
+      "category": "MEAT"
+    },
+    {
+      "text": "ウインナー",
+      "en": "Wiener sausage",
+      "category": "MEAT"
+    },
+    {
+      "text": "サラミ",
+      "en": "Salami",
+      "category": "MEAT"
+    },
+    {
+      "text": "チャーシュー",
+      "en": "Chashu braised pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "焼豚",
+      "en": "Roast pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "角煮",
+      "en": "Braised pork belly",
+      "category": "MEAT"
+    },
+    {
+      "text": "ポーク",
+      "en": "Pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "ビーフ",
+      "en": "Beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "チキン",
+      "en": "Chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "ハンバーグ",
+      "en": "Hamburg steak (meat patty)",
+      "category": "MEAT"
+    },
+    {
+      "text": "ミートボール",
+      "en": "Meatball",
+      "category": "MEAT"
+    },
+    {
+      "text": "レバー",
+      "en": "Liver",
+      "category": "MEAT"
+    },
+    {
+      "text": "ホルモン",
+      "en": "Offal / tripe",
+      "category": "MEAT"
+    },
+    {
+      "text": "手羽先",
+      "en": "Chicken wings",
+      "category": "MEAT"
+    },
+    {
+      "text": "ささみ",
+      "en": "Chicken tenderloin",
+      "category": "MEAT"
+    },
+    {
+      "text": "ロース",
+      "en": "Pork / beef loin",
+      "category": "MEAT"
+    },
+    {
+      "text": "カルビ",
+      "en": "Short ribs (beef/pork)",
+      "category": "MEAT"
+    },
+    {
+      "text": "ハラミ",
+      "en": "Skirt steak",
+      "category": "MEAT"
+    },
+    {
+      "text": "牛タン",
+      "en": "Beef tongue",
+      "category": "MEAT"
+    },
+    {
+      "text": "和牛",
+      "en": "Wagyu beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "魚肉",
+      "en": "Fish meat / surimi",
+      "category": "FISH"
+    },
+    {
+      "text": "魚粉",
+      "en": "Fish powder",
+      "category": "FISH"
+    },
+    {
+      "text": "鮮魚",
+      "en": "Fresh fish",
+      "category": "FISH"
+    },
+    {
+      "text": "焼き魚",
+      "en": "Grilled fish",
+      "category": "FISH"
+    },
+    {
+      "text": "煮魚",
+      "en": "Simmered fish",
+      "category": "FISH"
+    },
+    {
+      "text": "魚フライ",
+      "en": "Fried fish",
+      "category": "FISH"
+    },
+    {
+      "text": "かまぼこ",
+      "en": "Fish cake (Kamaboko)",
+      "category": "FISH"
+    },
+    {
+      "text": "カマボコ",
+      "en": "Fish cake (Kamaboko)",
+      "category": "FISH"
+    },
+    {
+      "text": "蒲鉾",
+      "en": "Fish cake (Kamaboko)",
+      "category": "FISH"
+    },
+    {
+      "text": "ちくわ",
+      "en": "Fish cake tube (Chikuwa)",
+      "category": "FISH"
+    },
+    {
+      "text": "チクワ",
+      "en": "Fish cake tube (Chikuwa)",
+      "category": "FISH"
+    },
+    {
+      "text": "竹輪",
+      "en": "Fish cake tube (Chikuwa)",
+      "category": "FISH"
+    },
+    {
+      "text": "はんぺん",
+      "en": "Fish cake (Hanpen)",
+      "category": "FISH"
+    },
+    {
+      "text": "さつま揚げ",
+      "en": "Fried fish cake",
+      "category": "FISH"
+    },
+    {
+      "text": "つみれ",
+      "en": "Fish balls",
+      "category": "FISH"
+    },
+    {
+      "text": "かにかま",
+      "en": "Imitation crab stick (fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "カニカマ",
+      "en": "Imitation crab stick (fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "ツナ",
+      "en": "Tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "マグロ",
+      "en": "Tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "まぐろ",
+      "en": "Tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "鮪",
+      "en": "Tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "サーモン",
+      "en": "Salmon",
+      "category": "FISH"
+    },
+    {
+      "text": "シャケ",
+      "en": "Salmon",
+      "category": "FISH"
+    },
+    {
+      "text": "鮭",
+      "en": "Salmon",
+      "category": "FISH"
+    },
+    {
+      "text": "サケ",
+      "en": "Salmon",
+      "category": "FISH"
+    },
+    {
+      "text": "さけ",
+      "en": "Salmon",
+      "category": "FISH"
+    },
+    {
+      "text": "鯖",
+      "en": "Mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "サバ",
+      "en": "Mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "さば",
+      "en": "Mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "鰯",
+      "en": "Sardine",
+      "category": "FISH"
+    },
+    {
+      "text": "イワシ",
+      "en": "Sardine",
+      "category": "FISH"
+    },
+    {
+      "text": "いわし",
+      "en": "Sardine",
+      "category": "FISH"
+    },
+    {
+      "text": "秋刀魚",
+      "en": "Pacific saury",
+      "category": "FISH"
+    },
+    {
+      "text": "サンマ",
+      "en": "Pacific saury",
+      "category": "FISH"
+    },
+    {
+      "text": "さんま",
+      "en": "Pacific saury",
+      "category": "FISH"
+    },
+    {
+      "text": "鯵",
+      "en": "Horse mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "アジ",
+      "en": "Horse mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "鱈",
+      "en": "Cod",
+      "category": "FISH"
+    },
+    {
+      "text": "タラ",
+      "en": "Cod",
+      "category": "FISH"
+    },
+    {
+      "text": "明太子",
+      "en": "Spicy pollock roe",
+      "category": "FISH"
+    },
+    {
+      "text": "たらこ",
+      "en": "Pollock roe",
+      "category": "FISH"
+    },
+    {
+      "text": "タラコ",
+      "en": "Pollock roe",
+      "category": "FISH"
+    },
+    {
+      "text": "いくら",
+      "en": "Salmon roe",
+      "category": "FISH"
+    },
+    {
+      "text": "イクラ",
+      "en": "Salmon roe",
+      "category": "FISH"
+    },
+    {
+      "text": "数の子",
+      "en": "Herring roe",
+      "category": "FISH"
+    },
+    {
+      "text": "うに",
+      "en": "Sea urchin",
+      "category": "FISH"
+    },
+    {
+      "text": "ウニ",
+      "en": "Sea urchin",
+      "category": "FISH"
+    },
+    {
+      "text": "しらす",
+      "en": "Whitebait (tiny fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "シラス",
+      "en": "Whitebait (tiny fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "じゃこ",
+      "en": "Dried baby sardines",
+      "category": "FISH"
+    },
+    {
+      "text": "うなぎ",
+      "en": "Eel",
+      "category": "FISH"
+    },
+    {
+      "text": "ウナギ",
+      "en": "Eel",
+      "category": "FISH"
+    },
+    {
+      "text": "鰻",
+      "en": "Eel",
+      "category": "FISH"
+    },
+    {
+      "text": "あなご",
+      "en": "Sea eel (anago)",
+      "category": "FISH"
+    },
+    {
+      "text": "アナゴ",
+      "en": "Sea eel (anago)",
+      "category": "FISH"
+    },
+    {
+      "text": "穴子",
+      "en": "Sea eel (anago)",
+      "category": "FISH"
+    },
+    {
+      "text": "かつお",
+      "en": "Bonito / skipjack tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "カツオ",
+      "en": "Bonito / skipjack tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "鰹",
+      "en": "Bonito / skipjack tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "ぶり",
+      "en": "Yellowtail fish",
+      "category": "FISH"
+    },
+    {
+      "text": "ブリ",
+      "en": "Yellowtail fish",
+      "category": "FISH"
+    },
+    {
+      "text": "はまち",
+      "en": "Young yellowtail",
+      "category": "FISH"
+    },
+    {
+      "text": "ほっけ",
+      "en": "Atka mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "ホッケ",
+      "en": "Atka mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "ししゃも",
+      "en": "Smelt fish",
+      "category": "FISH"
+    },
+    {
+      "text": "アンチョビ",
+      "en": "Anchovy",
+      "category": "FISH"
+    },
+    {
+      "text": "海老",
+      "en": "Shrimp / prawn",
+      "category": "FISH"
+    },
+    {
+      "text": "エビ",
+      "en": "Shrimp / prawn",
+      "category": "FISH"
+    },
+    {
+      "text": "えび",
+      "en": "Shrimp / prawn",
+      "category": "FISH"
+    },
+    {
+      "text": "蟹",
+      "en": "Crab",
+      "category": "FISH"
+    },
+    {
+      "text": "カニ",
+      "en": "Crab",
+      "category": "FISH"
+    },
+    {
+      "text": "かに",
+      "en": "Crab",
+      "category": "FISH"
+    },
+    {
+      "text": "烏賊",
+      "en": "Squid",
+      "category": "FISH"
+    },
+    {
+      "text": "イカ",
+      "en": "Squid",
+      "category": "FISH"
+    },
+    {
+      "text": "いか",
+      "en": "Squid",
+      "category": "FISH"
+    },
+    {
+      "text": "蛸",
+      "en": "Octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "タコ",
+      "en": "Octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "たこ",
+      "en": "Octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "帆立",
+      "en": "Scallop",
+      "category": "FISH"
+    },
+    {
+      "text": "ホタテ",
+      "en": "Scallop",
+      "category": "FISH"
+    },
+    {
+      "text": "ほたて",
+      "en": "Scallop",
+      "category": "FISH"
+    },
+    {
+      "text": "あさり",
+      "en": "Manila clam",
+      "category": "FISH"
+    },
+    {
+      "text": "アサリ",
+      "en": "Manila clam",
+      "category": "FISH"
+    },
+    {
+      "text": "しじみ",
+      "en": "Freshwater clam",
+      "category": "FISH"
+    },
+    {
+      "text": "シジミ",
+      "en": "Freshwater clam",
+      "category": "FISH"
+    },
+    {
+      "text": "はまぐり",
+      "en": "Hard clam",
+      "category": "FISH"
+    },
+    {
+      "text": "あわび",
+      "en": "Abalone",
+      "category": "FISH"
+    },
+    {
+      "text": "アワビ",
+      "en": "Abalone",
+      "category": "FISH"
+    },
+    {
+      "text": "牡蠣",
+      "en": "Oyster",
+      "category": "FISH"
+    },
+    {
+      "text": "カキ",
+      "en": "Oyster",
+      "category": "FISH"
+    },
+    {
+      "text": "貝柱",
+      "en": "Scallop / shellfish adductor",
+      "category": "FISH"
+    },
+    {
+      "text": "海鮮",
+      "en": "Seafood",
+      "category": "FISH"
+    },
+    {
+      "text": "シーフード",
+      "en": "Seafood",
+      "category": "FISH"
+    },
+    {
+      "text": "とんかつ",
+      "en": "Tonkatsu (fried pork cutlet)",
+      "category": "MEAT"
+    },
+    {
+      "text": "トンカツ",
+      "en": "Tonkatsu (fried pork cutlet)",
+      "category": "MEAT"
+    },
+    {
+      "text": "豚カツ",
+      "en": "Tonkatsu (fried pork cutlet)",
+      "category": "MEAT"
+    },
+    {
+      "text": "カツ丼",
+      "en": "Pork cutlet rice bowl",
+      "category": "MEAT"
+    },
+    {
+      "text": "かつ丼",
+      "en": "Pork cutlet rice bowl",
+      "category": "MEAT"
+    },
+    {
+      "text": "カツカレー",
+      "en": "Pork cutlet curry",
+      "category": "MEAT"
+    },
+    {
+      "text": "唐揚げ",
+      "en": "Karaage (fried chicken)",
+      "category": "MEAT"
+    },
+    {
+      "text": "から揚げ",
+      "en": "Karaage (fried chicken)",
+      "category": "MEAT"
+    },
+    {
+      "text": "からあげ",
+      "en": "Karaage (fried chicken)",
+      "category": "MEAT"
+    },
+    {
+      "text": "焼き鳥",
+      "en": "Yakitori (grilled chicken skewers)",
+      "category": "MEAT"
+    },
+    {
+      "text": "焼鳥",
+      "en": "Yakitori (grilled chicken skewers)",
+      "category": "MEAT"
+    },
+    {
+      "text": "やきとり",
+      "en": "Yakitori (grilled chicken skewers)",
+      "category": "MEAT"
+    },
+    {
+      "text": "牛丼",
+      "en": "Gyudon (beef rice bowl)",
+      "category": "MEAT"
+    },
+    {
+      "text": "豚丼",
+      "en": "Pork rice bowl",
+      "category": "MEAT"
+    },
+    {
+      "text": "親子丼",
+      "en": "Oyakodon (chicken & egg bowl)",
+      "category": "MEAT"
+    },
+    {
+      "text": "海鮮丼",
+      "en": "Seafood rice bowl",
+      "category": "FISH"
+    },
+    {
+      "text": "鉄火丼",
+      "en": "Raw tuna rice bowl",
+      "category": "FISH"
+    },
+    {
+      "text": "うな丼",
+      "en": "Grilled eel rice bowl",
+      "category": "FISH"
+    },
+    {
+      "text": "うな重",
+      "en": "Grilled eel over rice",
+      "category": "FISH"
+    },
+    {
+      "text": "焼肉",
+      "en": "Yakiniku (grilled meat)",
+      "category": "MEAT"
+    },
+    {
+      "text": "すき焼き",
+      "en": "Sukiyaki (beef hotpot)",
+      "category": "MEAT"
+    },
+    {
+      "text": "もつ鍋",
+      "en": "Offal / tripe hotpot",
+      "category": "MEAT"
+    },
+    {
+      "text": "生姜焼き",
+      "en": "Ginger pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "豚汁",
+      "en": "Tonjiru (pork miso soup)",
+      "category": "MEAT"
+    },
+    {
+      "text": "回鍋肉",
+      "en": "Twice-cooked pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "酢豚",
+      "en": "Sweet & sour pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "焼売",
+      "en": "Shumai (pork/shrimp dumplings)",
+      "category": "MEAT"
+    },
+    {
+      "text": "シュウマイ",
+      "en": "Shumai (pork/shrimp dumplings)",
+      "category": "MEAT"
+    },
+    {
+      "text": "肉まん",
+      "en": "Steamed pork bun",
+      "category": "MEAT"
+    },
+    {
+      "text": "肉じゃが",
+      "en": "Meat & potato stew",
+      "category": "MEAT"
+    },
+    {
+      "text": "たこ焼き",
+      "en": "Takoyaki (octopus balls)",
+      "category": "FISH"
+    },
+    {
+      "text": "たこやき",
+      "en": "Takoyaki (octopus balls)",
+      "category": "FISH"
+    },
+    {
+      "text": "タコ焼き",
+      "en": "Takoyaki (octopus balls)",
+      "category": "FISH"
+    },
+    {
+      "text": "刺身",
+      "en": "Sashimi (raw fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "さしみ",
+      "en": "Sashimi (raw fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "お造り",
+      "en": "Sashimi platter",
+      "category": "FISH"
+    },
+    {
+      "text": "寿司",
+      "en": "Sushi",
+      "category": "FISH"
+    },
+    {
+      "text": "すし",
+      "en": "Sushi",
+      "category": "FISH"
+    },
+    {
+      "text": "スシ",
+      "en": "Sushi",
+      "category": "FISH"
+    },
+    {
+      "text": "メンチカツ",
+      "en": "Fried minced-meat cutlet",
+      "category": "MEAT"
+    },
+    {
+      "text": "ローストビーフ",
+      "en": "Roast beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "ステーキ",
+      "en": "Steak",
+      "category": "MEAT"
+    },
+    {
+      "text": "ハンバーガー",
+      "en": "Hamburger",
+      "category": "MEAT"
+    },
+    {
+      "text": "ホットドッグ",
+      "en": "Hot dog (sausage)",
+      "category": "MEAT"
+    },
+    {
+      "text": "かつお節",
+      "en": "Bonito flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鰹節",
+      "en": "Bonito flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "カツオ節",
+      "en": "Bonito flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "かつおぶし",
+      "en": "Bonito flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "かつおだし",
+      "en": "Bonito dashi broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鰹だし",
+      "en": "Bonito dashi broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "かつおエキス",
+      "en": "Bonito extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鰹エキス",
+      "en": "Bonito extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "カツオエキス",
+      "en": "Bonito extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "宗田節",
+      "en": "Frigate tuna bonito flakes",
+      "category": "CAUTION"
+    },
+    {
+      "text": "さば節",
+      "en": "Dried mackerel flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鯖節",
+      "en": "Dried mackerel flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "むろ節",
+      "en": "Dried scad flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "いわし節",
+      "en": "Dried sardine flakes (dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "煮干し",
+      "en": "Dried baby sardines (niboshi dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "煮干",
+      "en": "Dried baby sardines (niboshi dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "にぼし",
+      "en": "Dried baby sardines (niboshi dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "いりこ",
+      "en": "Dried anchovies (iriko dashi)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "魚介エキス",
+      "en": "Seafood extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "魚介類",
+      "en": "Seafood / fish derivatives",
+      "category": "CAUTION"
+    },
+    {
+      "text": "魚介",
+      "en": "Seafood (often broth/extract)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "魚醤",
+      "en": "Fish sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ナンプラー",
+      "en": "Fish sauce (Nam Pla)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "オイスターソース",
+      "en": "Oyster sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "かきエキス",
+      "en": "Oyster extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "カキエキス",
+      "en": "Oyster extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "牡蠣エキス",
+      "en": "Oyster extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ほたてエキス",
+      "en": "Scallop extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ホタテエキス",
+      "en": "Scallop extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "あさりエキス",
+      "en": "Clam extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "アサリエキス",
+      "en": "Clam extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "えびエキス",
+      "en": "Shrimp extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "エビエキス",
+      "en": "Shrimp extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "かにエキス",
+      "en": "Crab extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "カニエキス",
+      "en": "Crab extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "いかエキス",
+      "en": "Squid extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "イカエキス",
+      "en": "Squid extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ポークエキス",
+      "en": "Pork extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "豚エキス",
+      "en": "Pork extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "豚骨",
+      "en": "Tonkotsu (pork bone broth)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "とんこつ",
+      "en": "Tonkotsu (pork bone broth)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "トンコツ",
+      "en": "Tonkotsu (pork bone broth)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "チキンエキス",
+      "en": "Chicken extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鶏エキス",
+      "en": "Chicken extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鶏がら",
+      "en": "Chicken bone stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鶏ガラ",
+      "en": "Chicken bone stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ビーフエキス",
+      "en": "Beef extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "牛エキス",
+      "en": "Beef extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "肉エキス",
+      "en": "Meat extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ミートエキス",
+      "en": "Meat extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ブイヨン",
+      "en": "Bouillon stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "コンソメ",
+      "en": "Consommé stock (usually meat)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "だしの素",
+      "en": "Dashi stock powder (usually bonito)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ほんだし",
+      "en": "Hondashi (bonito stock)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "白だし",
+      "en": "White dashi (usually bonito)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "めんつゆ",
+      "en": "Mentsuyu noodle sauce (usually bonito)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "麺つゆ",
+      "en": "Mentsuyu noodle sauce (usually bonito)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "出汁",
+      "en": "Dashi broth (usually fish/bonito)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "だし",
+      "en": "Dashi broth (usually fish/bonito)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ダシ",
+      "en": "Dashi broth (usually fish/bonito)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ゼラチン",
+      "en": "Gelatin (usually pork/beef)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "コラーゲン",
+      "en": "Collagen (animal/fish derived)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ラード",
+      "en": "Lard (pork fat)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "豚脂",
+      "en": "Pork fat (lard)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "牛脂",
+      "en": "Beef tallow",
+      "category": "CAUTION"
+    },
+    {
+      "text": "鶏脂",
+      "en": "Chicken fat",
+      "category": "CAUTION"
+    },
+    {
+      "text": "動物性油脂",
+      "en": "Animal fat / oil",
+      "category": "CAUTION"
+    },
+    {
+      "text": "動物油脂",
+      "en": "Animal fat / oil",
+      "category": "CAUTION"
+    },
+    {
+      "text": "動物性脂肪",
+      "en": "Animal fat",
+      "category": "CAUTION"
+    },
+    {
+      "text": "魚油",
+      "en": "Fish oil",
+      "category": "CAUTION"
+    },
+    {
+      "text": "コチニール",
+      "en": "Cochineal red dye (insect)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "カルミン",
+      "en": "Carmine dye (insect)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ラック色素",
+      "en": "Lac dye (insect)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "シェラック",
+      "en": "Shellac glaze (insect)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "キトサン",
+      "en": "Chitosan (shellfish)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "ラーメン",
+      "en": "Ramen",
+      "category": "CAUTION",
+      "note": "Usually pork/chicken/fish broth and chashu pork"
+    },
+    {
+      "text": "らーめん",
+      "en": "Ramen",
+      "category": "CAUTION",
+      "note": "Usually pork/chicken/fish broth and chashu pork"
+    },
+    {
+      "text": "うどん",
+      "en": "Udon noodle soup",
+      "category": "CAUTION",
+      "note": "Broth almost always uses bonito/niboshi dashi"
+    },
+    {
+      "text": "そば",
+      "en": "Soba noodles",
+      "category": "CAUTION",
+      "note": "Dipping sauce (tsuyu) almost always uses bonito dashi"
+    },
+    {
+      "text": "蕎麦",
+      "en": "Soba noodles",
+      "category": "CAUTION",
+      "note": "Dipping sauce (tsuyu) almost always uses bonito dashi"
+    },
+    {
+      "text": "焼きそば",
+      "en": "Yakisoba stir-fried noodles",
+      "category": "CAUTION",
+      "note": "Often cooked with pork and topped with bonito flakes"
+    },
+    {
+      "text": "やきそば",
+      "en": "Yakisoba stir-fried noodles",
+      "category": "CAUTION",
+      "note": "Often cooked with pork and topped with bonito flakes"
+    },
+    {
+      "text": "おでん",
+      "en": "Oden stew",
+      "category": "CAUTION",
+      "note": "Simmered in bonito dashi alongside fish cakes"
+    },
+    {
+      "text": "味噌汁",
+      "en": "Miso soup",
+      "category": "CAUTION",
+      "note": "Almost always uses bonito or anchovy dashi"
+    },
+    {
+      "text": "みそ汁",
+      "en": "Miso soup",
+      "category": "CAUTION",
+      "note": "Almost always uses bonito or anchovy dashi"
+    },
+    {
+      "text": "お好み焼き",
+      "en": "Okonomiyaki savory pancake",
+      "category": "CAUTION",
+      "note": "Often contains pork/seafood & topped with bonito flakes"
+    },
+    {
+      "text": "カレー",
+      "en": "Japanese curry",
+      "category": "CAUTION",
+      "note": "Curry roux often contains beef/pork extract or lard"
+    },
+    {
+      "text": "ハヤシライス",
+      "en": "Hayashi rice",
+      "category": "CAUTION",
+      "note": "Usually made with beef & demi-glace stock"
+    },
+    {
+      "text": "オムライス",
+      "en": "Omurice",
+      "category": "CAUTION",
+      "note": "Rice inside often contains diced chicken or ham"
+    },
+    {
+      "text": "チャーハン",
+      "en": "Fried rice",
+      "category": "CAUTION",
+      "note": "Often contains chashu pork, ham, or lard"
+    },
+    {
+      "text": "炒飯",
+      "en": "Fried rice",
+      "category": "CAUTION",
+      "note": "Often contains chashu pork, ham, or lard"
+    },
+    {
+      "text": "餃子",
+      "en": "Gyoza dumplings",
+      "category": "CAUTION",
+      "note": "Usually filled with minced pork unless vegetable gyoza"
+    },
+    {
+      "text": "ギョーザ",
+      "en": "Gyoza dumplings",
+      "category": "CAUTION",
+      "note": "Usually filled with minced pork unless vegetable gyoza"
+    },
+    {
+      "text": "麻婆豆腐",
+      "en": "Mapo tofu",
+      "category": "CAUTION",
+      "note": "Usually cooked with minced pork and chicken stock"
+    },
+    {
+      "text": "コロッケ",
+      "en": "Croquette",
+      "category": "CAUTION",
+      "note": "Often contains minced beef/pork or fried in lard"
+    },
+    {
+      "text": "しゃぶしゃぶ",
+      "en": "Shabu-shabu hotpot",
+      "category": "CAUTION",
+      "note": "Usually served with beef/pork"
+    },
+    {
+      "text": "キムチ",
+      "en": "Kimchi",
+      "category": "CAUTION",
+      "note": "Usually contains fish sauce or salted shrimp"
+    },
+    {
+      "text": "鶏卵",
+      "en": "Chicken egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "全卵",
+      "en": "Whole egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "卵白",
+      "en": "Egg white",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "卵黄",
+      "en": "Egg yolk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乾燥卵",
+      "en": "Dried egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "液卵",
+      "en": "Liquid egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "卵殻カルシウム",
+      "en": "Eggshell calcium",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "たまご",
+      "en": "Egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "タマゴ",
+      "en": "Egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "玉子",
+      "en": "Egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "卵",
+      "en": "Egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "マヨネーズ",
+      "en": "Mayonnaise (contains egg)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乳成分",
+      "en": "Milk / dairy ingredients",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "牛乳",
+      "en": "Cow's milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "生乳",
+      "en": "Raw milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "脱脂粉乳",
+      "en": "Skim milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "全粉乳",
+      "en": "Whole milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "粉乳",
+      "en": "Milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "練乳",
+      "en": "Condensed milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乳糖",
+      "en": "Lactose (milk sugar)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乳脂肪",
+      "en": "Milk fat",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乳たんぱく",
+      "en": "Milk protein",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乳蛋白",
+      "en": "Milk protein",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乳製品",
+      "en": "Dairy products",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "ホエイ",
+      "en": "Whey (dairy)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "ホエー",
+      "en": "Whey (dairy)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "カゼイン",
+      "en": "Casein (milk protein)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "バター",
+      "en": "Butter",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "チーズ",
+      "en": "Cheese",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "ヨーグルト",
+      "en": "Yogurt",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "生クリーム",
+      "en": "Fresh dairy cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "ホイップクリーム",
+      "en": "Whipped cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "乳クリーム",
+      "en": "Dairy cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "アイスクリーム",
+      "en": "Ice cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "はちみつ",
+      "en": "Honey",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "ハチミツ",
+      "en": "Honey",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "蜂蜜",
+      "en": "Honey",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "蜜蝋",
+      "en": "Beeswax",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "ミツロウ",
+      "en": "Beeswax",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "ローヤルゼリー",
+      "en": "Royal jelly (bee)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "プロポリス",
+      "en": "Propolis (bee)",
+      "category": "DAIRY_EGG"
+    }
+  ]
+}

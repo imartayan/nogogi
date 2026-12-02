@@ -1,0 +1,2256 @@
+{
+  "script": "cjk",
+  "language": "ko",
+  "clause_starters": [
+    "이 제품은",
+    "본 제품은"
+  ],
+  "facility_markers": [
+    "같은 제조시설",
+    "같은제조시설",
+    "동일한 제조시설",
+    "동일제조시설",
+    "같은 시설",
+    "같은시설",
+    "동일 시설",
+    "동일시설",
+    "혼입 가능",
+    "혼입가능",
+    "혼입될 수",
+    "혼입될수",
+    "제조하고 있습니다",
+    "생산하고 있습니다",
+    "제조한 시설",
+    "사용한 제품과 같은",
+    "제조시설에서"
+  ],
+  "safe_compounds": [
+    "콩고기",
+    "대체육",
+    "대체고기",
+    "식물성고기",
+    "식물성햄",
+    "식물성소시지",
+    "식물성베이컨",
+    "식물성유지",
+    "식물성크림",
+    "식물성단백",
+    "식물성유",
+    "비건고기",
+    "비건햄",
+    "비건어묵",
+    "비건만두",
+    "비건라면",
+    "비건김치",
+    "비건치즈",
+    "비건마요",
+    "비건육수",
+    "채식만두",
+    "채식라면",
+    "채식김치",
+    "채식어묵",
+    "채소육수",
+    "야채육수",
+    "채수",
+    "표고버섯육수",
+    "버섯육수",
+    "다시마육수",
+    "무육수",
+    "채소다시",
+    "표고다시",
+    "야채다시",
+    "다시마",
+    "햄프",
+    "두유",
+    "두유크림",
+    "코코넛밀크",
+    "코코넛크림",
+    "귀리우유",
+    "오트밀크",
+    "아몬드밀크",
+    "아몬드우유",
+    "쌀우유",
+    "비건우유",
+    "비건버터",
+    "식물성버터",
+    "식물성치즈",
+    "땅콩버터",
+    "피넛버터",
+    "코코아버터",
+    "카카오버터",
+    "산채비빔밥",
+    "야채만두"
+  ],
+  "terms": [
+    {
+      "text": "돼지고기",
+      "en": "Pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "돈육",
+      "en": "Pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "흑돼지",
+      "en": "Black pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "쇠고기",
+      "en": "Beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "소고기",
+      "en": "Beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "한우",
+      "en": "Korean beef (Hanwoo)",
+      "category": "MEAT"
+    },
+    {
+      "text": "우육",
+      "en": "Beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "육우",
+      "en": "Beef cattle",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭고기",
+      "en": "Chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "계육",
+      "en": "Chicken meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭가슴살",
+      "en": "Chicken breast",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭다리",
+      "en": "Chicken leg",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭날개",
+      "en": "Chicken wing",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭발",
+      "en": "Chicken feet",
+      "category": "MEAT"
+    },
+    {
+      "text": "훈제닭",
+      "en": "Smoked chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "오리고기",
+      "en": "Duck meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "훈제오리",
+      "en": "Smoked duck",
+      "category": "MEAT"
+    },
+    {
+      "text": "오리훈제",
+      "en": "Smoked duck",
+      "category": "MEAT"
+    },
+    {
+      "text": "양고기",
+      "en": "Lamb / mutton",
+      "category": "MEAT"
+    },
+    {
+      "text": "염소고기",
+      "en": "Goat meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "말고기",
+      "en": "Horse meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "고기",
+      "en": "Meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "육류",
+      "en": "Meat products",
+      "category": "MEAT"
+    },
+    {
+      "text": "식육",
+      "en": "Edible meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "생고기",
+      "en": "Raw meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "정육",
+      "en": "Butchered meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "다짐육",
+      "en": "Minced meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "분쇄육",
+      "en": "Ground meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "베이컨",
+      "en": "Bacon",
+      "category": "MEAT"
+    },
+    {
+      "text": "소시지",
+      "en": "Sausage",
+      "category": "MEAT"
+    },
+    {
+      "text": "소세지",
+      "en": "Sausage",
+      "category": "MEAT"
+    },
+    {
+      "text": "프랑크",
+      "en": "Frankfurter sausage",
+      "category": "MEAT"
+    },
+    {
+      "text": "비엔나",
+      "en": "Vienna sausage",
+      "category": "MEAT"
+    },
+    {
+      "text": "살라미",
+      "en": "Salami",
+      "category": "MEAT"
+    },
+    {
+      "text": "페퍼로니",
+      "en": "Pepperoni",
+      "category": "MEAT"
+    },
+    {
+      "text": "스팸",
+      "en": "Spam (canned pork)",
+      "category": "MEAT"
+    },
+    {
+      "text": "런천미트",
+      "en": "Luncheon meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "미트볼",
+      "en": "Meatball",
+      "category": "MEAT"
+    },
+    {
+      "text": "햄",
+      "en": "Ham",
+      "category": "MEAT"
+    },
+    {
+      "text": "육포",
+      "en": "Beef / meat jerky",
+      "category": "MEAT"
+    },
+    {
+      "text": "차돌박이",
+      "en": "Beef brisket",
+      "category": "MEAT"
+    },
+    {
+      "text": "삼겹살",
+      "en": "Pork belly",
+      "category": "MEAT"
+    },
+    {
+      "text": "목살",
+      "en": "Pork neck",
+      "category": "MEAT"
+    },
+    {
+      "text": "항정살",
+      "en": "Pork jowl",
+      "category": "MEAT"
+    },
+    {
+      "text": "가브리살",
+      "en": "Pork shoulder cut",
+      "category": "MEAT"
+    },
+    {
+      "text": "갈매기살",
+      "en": "Pork skirt meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "등심",
+      "en": "Sirloin / loin",
+      "category": "MEAT"
+    },
+    {
+      "text": "안심",
+      "en": "Tenderloin",
+      "category": "MEAT"
+    },
+    {
+      "text": "채끝",
+      "en": "Striploin beef",
+      "category": "MEAT"
+    },
+    {
+      "text": "갈비",
+      "en": "Ribs (beef or pork)",
+      "category": "MEAT"
+    },
+    {
+      "text": "LA갈비",
+      "en": "LA-style beef ribs",
+      "category": "MEAT"
+    },
+    {
+      "text": "등갈비",
+      "en": "Pork back ribs",
+      "category": "MEAT"
+    },
+    {
+      "text": "쪽갈비",
+      "en": "Spare ribs",
+      "category": "MEAT"
+    },
+    {
+      "text": "곱창",
+      "en": "Small intestine (tripe)",
+      "category": "MEAT"
+    },
+    {
+      "text": "막창",
+      "en": "Abomasum / intestine",
+      "category": "MEAT"
+    },
+    {
+      "text": "대창",
+      "en": "Large intestine",
+      "category": "MEAT"
+    },
+    {
+      "text": "순대",
+      "en": "Korean blood sausage",
+      "category": "MEAT"
+    },
+    {
+      "text": "선지",
+      "en": "Coagulated ox blood",
+      "category": "MEAT"
+    },
+    {
+      "text": "족발",
+      "en": "Braised pig's trotters",
+      "category": "MEAT"
+    },
+    {
+      "text": "보쌈",
+      "en": "Boiled pork wraps",
+      "category": "MEAT"
+    },
+    {
+      "text": "수육",
+      "en": "Boiled pork / beef slices",
+      "category": "MEAT"
+    },
+    {
+      "text": "편육",
+      "en": "Pressed boiled meat",
+      "category": "MEAT"
+    },
+    {
+      "text": "제육",
+      "en": "Pork (often spicy stir-fried)",
+      "category": "MEAT"
+    },
+    {
+      "text": "육회",
+      "en": "Raw beef tartare",
+      "category": "MEAT"
+    },
+    {
+      "text": "차슈",
+      "en": "Chashu braised pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "치킨",
+      "en": "Fried / roast chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "통닭",
+      "en": "Whole fried chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "생선",
+      "en": "Fish",
+      "category": "FISH"
+    },
+    {
+      "text": "어류",
+      "en": "Fish",
+      "category": "FISH"
+    },
+    {
+      "text": "어육",
+      "en": "Fish paste / surimi",
+      "category": "FISH"
+    },
+    {
+      "text": "어분",
+      "en": "Fish meal / powder",
+      "category": "FISH"
+    },
+    {
+      "text": "어묵",
+      "en": "Fish cake (Eomuk)",
+      "category": "FISH"
+    },
+    {
+      "text": "오뎅",
+      "en": "Fish cake (Oden)",
+      "category": "FISH"
+    },
+    {
+      "text": "어포",
+      "en": "Dried fish snack",
+      "category": "FISH"
+    },
+    {
+      "text": "게맛살",
+      "en": "Imitation crab stick (fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "맛살",
+      "en": "Crab stick (surimi fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "크래미",
+      "en": "Crab stick (fish)",
+      "category": "FISH"
+    },
+    {
+      "text": "해산물",
+      "en": "Seafood",
+      "category": "FISH"
+    },
+    {
+      "text": "해물",
+      "en": "Seafood",
+      "category": "FISH"
+    },
+    {
+      "text": "수산물",
+      "en": "Marine / seafood products",
+      "category": "FISH"
+    },
+    {
+      "text": "건어물",
+      "en": "Dried fish / seafood",
+      "category": "FISH"
+    },
+    {
+      "text": "잔멸치",
+      "en": "Tiny dried anchovies",
+      "category": "FISH"
+    },
+    {
+      "text": "멸치",
+      "en": "Anchovy",
+      "category": "FISH"
+    },
+    {
+      "text": "참치",
+      "en": "Tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "다랑어",
+      "en": "Tuna",
+      "category": "FISH"
+    },
+    {
+      "text": "가다랑어",
+      "en": "Skipjack tuna / bonito",
+      "category": "FISH"
+    },
+    {
+      "text": "연어",
+      "en": "Salmon",
+      "category": "FISH"
+    },
+    {
+      "text": "고등어",
+      "en": "Mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "삼치",
+      "en": "Spanish mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "갈치",
+      "en": "Hairtail / cutlassfish",
+      "category": "FISH"
+    },
+    {
+      "text": "조기",
+      "en": "Yellow croaker fish",
+      "category": "FISH"
+    },
+    {
+      "text": "굴비",
+      "en": "Dried yellow croaker",
+      "category": "FISH"
+    },
+    {
+      "text": "명태",
+      "en": "Alaska pollock",
+      "category": "FISH"
+    },
+    {
+      "text": "동태",
+      "en": "Frozen pollock",
+      "category": "FISH"
+    },
+    {
+      "text": "생태",
+      "en": "Fresh pollock",
+      "category": "FISH"
+    },
+    {
+      "text": "황태",
+      "en": "Dried pollock",
+      "category": "FISH"
+    },
+    {
+      "text": "북어",
+      "en": "Dried pollock",
+      "category": "FISH"
+    },
+    {
+      "text": "코다리",
+      "en": "Half-dried pollock",
+      "category": "FISH"
+    },
+    {
+      "text": "광어",
+      "en": "Flounder / flatfish",
+      "category": "FISH"
+    },
+    {
+      "text": "우럭",
+      "en": "Rockfish",
+      "category": "FISH"
+    },
+    {
+      "text": "도미",
+      "en": "Sea bream",
+      "category": "FISH"
+    },
+    {
+      "text": "방어",
+      "en": "Yellowtail fish",
+      "category": "FISH"
+    },
+    {
+      "text": "전어",
+      "en": "Gizzard shad fish",
+      "category": "FISH"
+    },
+    {
+      "text": "청어",
+      "en": "Herring",
+      "category": "FISH"
+    },
+    {
+      "text": "꽁치",
+      "en": "Pacific saury",
+      "category": "FISH"
+    },
+    {
+      "text": "정어리",
+      "en": "Sardine",
+      "category": "FISH"
+    },
+    {
+      "text": "임연수",
+      "en": "Atka mackerel",
+      "category": "FISH"
+    },
+    {
+      "text": "아귀",
+      "en": "Monkfish",
+      "category": "FISH"
+    },
+    {
+      "text": "복어",
+      "en": "Pufferfish",
+      "category": "FISH"
+    },
+    {
+      "text": "장어",
+      "en": "Eel",
+      "category": "FISH"
+    },
+    {
+      "text": "꼼장어",
+      "en": "Hagfish",
+      "category": "FISH"
+    },
+    {
+      "text": "미꾸라지",
+      "en": "Loach fish",
+      "category": "FISH"
+    },
+    {
+      "text": "가자미",
+      "en": "Flounder",
+      "category": "FISH"
+    },
+    {
+      "text": "쥐포",
+      "en": "Dried filefish jerky",
+      "category": "FISH"
+    },
+    {
+      "text": "진미채",
+      "en": "Shredded dried squid",
+      "category": "FISH"
+    },
+    {
+      "text": "오징어",
+      "en": "Squid",
+      "category": "FISH"
+    },
+    {
+      "text": "한치",
+      "en": "Cuttlefish / spear squid",
+      "category": "FISH"
+    },
+    {
+      "text": "갑오징어",
+      "en": "Cuttlefish",
+      "category": "FISH"
+    },
+    {
+      "text": "낙지",
+      "en": "Small octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "문어",
+      "en": "Giant octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "쭈꾸미",
+      "en": "Webfoot octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "주꾸미",
+      "en": "Webfoot octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "새우젓",
+      "en": "Salted fermented shrimp",
+      "category": "FISH",
+      "note": "Contains whole tiny shrimp"
+    },
+    {
+      "text": "건새우",
+      "en": "Dried shrimp",
+      "category": "FISH"
+    },
+    {
+      "text": "새우",
+      "en": "Shrimp / prawn",
+      "category": "FISH"
+    },
+    {
+      "text": "대하",
+      "en": "King prawn",
+      "category": "FISH"
+    },
+    {
+      "text": "크릴",
+      "en": "Krill",
+      "category": "FISH"
+    },
+    {
+      "text": "꽃게",
+      "en": "Blue crab",
+      "category": "FISH"
+    },
+    {
+      "text": "대게",
+      "en": "Snow crab",
+      "category": "FISH"
+    },
+    {
+      "text": "홍게",
+      "en": "Red snow crab",
+      "category": "FISH"
+    },
+    {
+      "text": "게살",
+      "en": "Crab meat",
+      "category": "FISH"
+    },
+    {
+      "text": "간장게장",
+      "en": "Soy-marinated raw crab",
+      "category": "FISH"
+    },
+    {
+      "text": "양념게장",
+      "en": "Spicy marinated raw crab",
+      "category": "FISH"
+    },
+    {
+      "text": "게장",
+      "en": "Marinated crab",
+      "category": "FISH"
+    },
+    {
+      "text": "랍스터",
+      "en": "Lobster",
+      "category": "FISH"
+    },
+    {
+      "text": "바닷가재",
+      "en": "Lobster",
+      "category": "FISH"
+    },
+    {
+      "text": "조개류",
+      "en": "Shellfish / clams",
+      "category": "FISH"
+    },
+    {
+      "text": "조개",
+      "en": "Clam / shellfish",
+      "category": "FISH"
+    },
+    {
+      "text": "바지락",
+      "en": "Manila clam",
+      "category": "FISH"
+    },
+    {
+      "text": "모시조개",
+      "en": "Surf clam",
+      "category": "FISH"
+    },
+    {
+      "text": "동죽",
+      "en": "Surf clam",
+      "category": "FISH"
+    },
+    {
+      "text": "꼬막",
+      "en": "Cockle shellfish",
+      "category": "FISH"
+    },
+    {
+      "text": "가리비",
+      "en": "Scallop",
+      "category": "FISH"
+    },
+    {
+      "text": "키조개",
+      "en": "Pen shell scallop",
+      "category": "FISH"
+    },
+    {
+      "text": "홍합",
+      "en": "Mussel",
+      "category": "FISH"
+    },
+    {
+      "text": "전복",
+      "en": "Abalone",
+      "category": "FISH"
+    },
+    {
+      "text": "소라",
+      "en": "Conch / sea snail",
+      "category": "FISH"
+    },
+    {
+      "text": "골뱅이",
+      "en": "Sea snail (whelk)",
+      "category": "FISH"
+    },
+    {
+      "text": "우렁이",
+      "en": "Freshwater snail",
+      "category": "FISH"
+    },
+    {
+      "text": "다슬기",
+      "en": "Marsh snail",
+      "category": "FISH"
+    },
+    {
+      "text": "생굴",
+      "en": "Raw oyster",
+      "category": "FISH"
+    },
+    {
+      "text": "석화",
+      "en": "Oyster in shell",
+      "category": "FISH"
+    },
+    {
+      "text": "멍게",
+      "en": "Sea squirt",
+      "category": "FISH"
+    },
+    {
+      "text": "해삼",
+      "en": "Sea cucumber",
+      "category": "FISH"
+    },
+    {
+      "text": "성게",
+      "en": "Sea urchin",
+      "category": "FISH"
+    },
+    {
+      "text": "명란젓",
+      "en": "Salted pollock roe",
+      "category": "FISH"
+    },
+    {
+      "text": "명란",
+      "en": "Pollock roe",
+      "category": "FISH"
+    },
+    {
+      "text": "날치알",
+      "en": "Flying fish roe",
+      "category": "FISH"
+    },
+    {
+      "text": "연어알",
+      "en": "Salmon roe",
+      "category": "FISH"
+    },
+    {
+      "text": "창란젓",
+      "en": "Salted pollock tripe",
+      "category": "FISH"
+    },
+    {
+      "text": "오징어젓",
+      "en": "Salted fermented squid",
+      "category": "FISH"
+    },
+    {
+      "text": "낙지젓",
+      "en": "Salted fermented octopus",
+      "category": "FISH"
+    },
+    {
+      "text": "어리굴젓",
+      "en": "Salted fermented oysters",
+      "category": "FISH"
+    },
+    {
+      "text": "젓갈",
+      "en": "Salted fermented seafood",
+      "category": "FISH"
+    },
+    {
+      "text": "생선회",
+      "en": "Raw fish (sashimi)",
+      "category": "FISH"
+    },
+    {
+      "text": "활어회",
+      "en": "Live-sliced raw fish",
+      "category": "FISH"
+    },
+    {
+      "text": "물회",
+      "en": "Cold raw fish soup",
+      "category": "FISH"
+    },
+    {
+      "text": "회덮밥",
+      "en": "Raw fish rice bowl",
+      "category": "FISH"
+    },
+    {
+      "text": "초밥",
+      "en": "Sushi",
+      "category": "FISH"
+    },
+    {
+      "text": "스시",
+      "en": "Sushi",
+      "category": "FISH"
+    },
+    {
+      "text": "사시미",
+      "en": "Sashimi",
+      "category": "FISH"
+    },
+    {
+      "text": "생선까스",
+      "en": "Breaded fried fish cutlet",
+      "category": "FISH"
+    },
+    {
+      "text": "타코야끼",
+      "en": "Takoyaki (octopus balls)",
+      "category": "FISH"
+    },
+    {
+      "text": "타코야키",
+      "en": "Takoyaki (octopus balls)",
+      "category": "FISH"
+    },
+    {
+      "text": "게",
+      "en": "Crab",
+      "category": "FISH",
+      "exactToken": true
+    },
+    {
+      "text": "굴",
+      "en": "Oyster",
+      "category": "FISH",
+      "exactToken": true
+    },
+    {
+      "text": "회",
+      "en": "Raw fish (Hoe)",
+      "category": "FISH",
+      "exactToken": true
+    },
+    {
+      "text": "불고기",
+      "en": "Bulgogi (marinated beef/pork)",
+      "category": "MEAT"
+    },
+    {
+      "text": "제육볶음",
+      "en": "Spicy stir-fried pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "오삼불고기",
+      "en": "Stir-fried squid & pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭갈비",
+      "en": "Spicy stir-fried chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "찜닭",
+      "en": "Braised chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭볶음탕",
+      "en": "Spicy braised chicken stew",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭도리탕",
+      "en": "Spicy braised chicken stew",
+      "category": "MEAT"
+    },
+    {
+      "text": "삼계탕",
+      "en": "Ginseng chicken soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭한마리",
+      "en": "Whole chicken hotpot",
+      "category": "MEAT"
+    },
+    {
+      "text": "설렁탕",
+      "en": "Ox bone & beef soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "곰탕",
+      "en": "Beef & bone soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "꼬리곰탕",
+      "en": "Oxtail soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "도가니탕",
+      "en": "Beef knee tendon soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "갈비탕",
+      "en": "Beef short-rib soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "감자탕",
+      "en": "Pork spine & potato stew",
+      "category": "MEAT",
+      "note": "Contains pork bones despite the name 'potato'"
+    },
+    {
+      "text": "뼈해장국",
+      "en": "Pork spine hangover soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "육개장",
+      "en": "Spicy shredded beef soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "내장탕",
+      "en": "Beef tripe / offal soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "선지해장국",
+      "en": "Ox blood hangover soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "돼지국밥",
+      "en": "Pork & rice soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "순대국밥",
+      "en": "Blood sausage & pork soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "순대국",
+      "en": "Blood sausage & pork soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "소머리국밥",
+      "en": "Cow head meat soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "굴국밥",
+      "en": "Oyster & rice soup",
+      "category": "FISH"
+    },
+    {
+      "text": "추어탕",
+      "en": "Loach fish soup",
+      "category": "FISH"
+    },
+    {
+      "text": "해물탕",
+      "en": "Spicy seafood stew",
+      "category": "FISH"
+    },
+    {
+      "text": "매운탕",
+      "en": "Spicy fish stew",
+      "category": "FISH"
+    },
+    {
+      "text": "알탕",
+      "en": "Spicy fish roe soup",
+      "category": "FISH"
+    },
+    {
+      "text": "북엇국",
+      "en": "Dried pollock soup",
+      "category": "FISH"
+    },
+    {
+      "text": "황태국",
+      "en": "Dried pollock soup",
+      "category": "FISH"
+    },
+    {
+      "text": "황태해장국",
+      "en": "Dried pollock hangover soup",
+      "category": "FISH"
+    },
+    {
+      "text": "소고기무국",
+      "en": "Beef & radish soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "아귀찜",
+      "en": "Spicy braised monkfish",
+      "category": "FISH"
+    },
+    {
+      "text": "해물찜",
+      "en": "Spicy braised seafood",
+      "category": "FISH"
+    },
+    {
+      "text": "해물파전",
+      "en": "Seafood green-onion pancake",
+      "category": "FISH"
+    },
+    {
+      "text": "굴전",
+      "en": "Pan-fried oysters",
+      "category": "FISH"
+    },
+    {
+      "text": "동태전",
+      "en": "Pan-fried pollock",
+      "category": "FISH"
+    },
+    {
+      "text": "육전",
+      "en": "Pan-fried beef pancake",
+      "category": "MEAT"
+    },
+    {
+      "text": "돈까스",
+      "en": "Pork cutlet (Tonkatsu)",
+      "category": "MEAT"
+    },
+    {
+      "text": "돈가스",
+      "en": "Pork cutlet (Tonkatsu)",
+      "category": "MEAT"
+    },
+    {
+      "text": "치킨까스",
+      "en": "Chicken cutlet",
+      "category": "MEAT"
+    },
+    {
+      "text": "함박스테이크",
+      "en": "Hamburg steak (meat patty)",
+      "category": "MEAT"
+    },
+    {
+      "text": "스테이크",
+      "en": "Steak",
+      "category": "MEAT"
+    },
+    {
+      "text": "탕수육",
+      "en": "Sweet & sour pork",
+      "category": "MEAT"
+    },
+    {
+      "text": "깐풍기",
+      "en": "Spicy garlic fried chicken",
+      "category": "MEAT"
+    },
+    {
+      "text": "유린기",
+      "en": "Crispy fried chicken in soy sauce",
+      "category": "MEAT"
+    },
+    {
+      "text": "동파육",
+      "en": "Braised pork belly",
+      "category": "MEAT"
+    },
+    {
+      "text": "멘보샤",
+      "en": "Fried shrimp toast",
+      "category": "FISH"
+    },
+    {
+      "text": "팔보채",
+      "en": "Stir-fried seafood & pork",
+      "category": "FISH"
+    },
+    {
+      "text": "양장피",
+      "en": "Seafood & pork starch noodles",
+      "category": "FISH"
+    },
+    {
+      "text": "짬뽕",
+      "en": "Jjamppong (spicy seafood/pork noodles)",
+      "category": "FISH"
+    },
+    {
+      "text": "부대찌개",
+      "en": "Army stew (ham, sausage, Spam)",
+      "category": "MEAT"
+    },
+    {
+      "text": "떡갈비",
+      "en": "Grilled beef/pork rib patties",
+      "category": "MEAT"
+    },
+    {
+      "text": "갈비찜",
+      "en": "Braised beef/pork ribs",
+      "category": "MEAT"
+    },
+    {
+      "text": "양꼬치",
+      "en": "Lamb skewers",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭꼬치",
+      "en": "Chicken skewers",
+      "category": "MEAT"
+    },
+    {
+      "text": "규동",
+      "en": "Beef rice bowl (Gyudon)",
+      "category": "MEAT"
+    },
+    {
+      "text": "가츠동",
+      "en": "Pork cutlet rice bowl",
+      "category": "MEAT"
+    },
+    {
+      "text": "오야코동",
+      "en": "Chicken & egg rice bowl",
+      "category": "MEAT"
+    },
+    {
+      "text": "참치마요",
+      "en": "Tuna mayo",
+      "category": "FISH"
+    },
+    {
+      "text": "참치김밥",
+      "en": "Tuna gimbap",
+      "category": "FISH"
+    },
+    {
+      "text": "소떡소떡",
+      "en": "Sausage & rice cake skewer",
+      "category": "MEAT"
+    },
+    {
+      "text": "핫도그",
+      "en": "Corn dog / hot dog (sausage)",
+      "category": "MEAT"
+    },
+    {
+      "text": "햄버거",
+      "en": "Hamburger",
+      "category": "MEAT"
+    },
+    {
+      "text": "고기만두",
+      "en": "Meat dumplings",
+      "category": "MEAT"
+    },
+    {
+      "text": "갈비만두",
+      "en": "Rib-meat dumplings",
+      "category": "MEAT"
+    },
+    {
+      "text": "새우만두",
+      "en": "Shrimp dumplings",
+      "category": "FISH"
+    },
+    {
+      "text": "고기국수",
+      "en": "Pork broth & sliced pork noodles",
+      "category": "MEAT"
+    },
+    {
+      "text": "닭칼국수",
+      "en": "Chicken noodle soup",
+      "category": "MEAT"
+    },
+    {
+      "text": "바지락칼국수",
+      "en": "Clam noodle soup",
+      "category": "FISH"
+    },
+    {
+      "text": "해물칼국수",
+      "en": "Seafood noodle soup",
+      "category": "FISH"
+    },
+    {
+      "text": "멸치다시마육수",
+      "en": "Anchovy & kelp broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "멸치육수",
+      "en": "Anchovy broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "멸치다시",
+      "en": "Anchovy dashi stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "멸치추출물",
+      "en": "Anchovy extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "멸치농축액",
+      "en": "Anchovy concentrate",
+      "category": "CAUTION"
+    },
+    {
+      "text": "멸치분말",
+      "en": "Anchovy powder",
+      "category": "CAUTION"
+    },
+    {
+      "text": "사골육수",
+      "en": "Beef bone broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "사골곰탕",
+      "en": "Beef bone broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "사골추출물",
+      "en": "Beef bone extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "사골농축액",
+      "en": "Beef bone concentrate",
+      "category": "CAUTION"
+    },
+    {
+      "text": "사골",
+      "en": "Beef leg bone (broth base)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "우골농축액",
+      "en": "Beef bone concentrate",
+      "category": "CAUTION"
+    },
+    {
+      "text": "우골추출물",
+      "en": "Beef bone extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "우골",
+      "en": "Beef bone stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돈골농축액",
+      "en": "Pork bone concentrate",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돈골추출물",
+      "en": "Pork bone extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돈골",
+      "en": "Pork bone stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돈코츠",
+      "en": "Tonkotsu (pork bone broth)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "쇠고기육수",
+      "en": "Beef broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "소고기육수",
+      "en": "Beef broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "쇠고기추출물",
+      "en": "Beef extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "소고기추출물",
+      "en": "Beef extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "쇠고기농축액",
+      "en": "Beef concentrate",
+      "category": "CAUTION"
+    },
+    {
+      "text": "쇠고기분말",
+      "en": "Beef seasoning powder",
+      "category": "CAUTION"
+    },
+    {
+      "text": "쇠고기시즈닝",
+      "en": "Beef seasoning",
+      "category": "CAUTION"
+    },
+    {
+      "text": "쇠고기맛",
+      "en": "Beef flavoring / seasoning",
+      "category": "CAUTION"
+    },
+    {
+      "text": "소고기맛",
+      "en": "Beef flavoring / seasoning",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돼지고기추출물",
+      "en": "Pork extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돈육추출물",
+      "en": "Pork extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "닭육수",
+      "en": "Chicken broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "닭고기추출물",
+      "en": "Chicken extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "치킨스톡",
+      "en": "Chicken stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "치킨파우더",
+      "en": "Chicken seasoning powder",
+      "category": "CAUTION"
+    },
+    {
+      "text": "치킨추출물",
+      "en": "Chicken extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "치킨엑기스",
+      "en": "Chicken extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "치킨시즈닝",
+      "en": "Chicken seasoning",
+      "category": "CAUTION"
+    },
+    {
+      "text": "가쓰오부시",
+      "en": "Bonito flakes / broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "가쓰오추출물",
+      "en": "Bonito extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "가쓰오장국",
+      "en": "Bonito soup base",
+      "category": "CAUTION"
+    },
+    {
+      "text": "가쓰오",
+      "en": "Bonito (fish broth base)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "가다랑어추출물",
+      "en": "Skipjack tuna / bonito extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "가다랑어농축액",
+      "en": "Bonito concentrate",
+      "category": "CAUTION"
+    },
+    {
+      "text": "가다랑어분말",
+      "en": "Bonito powder",
+      "category": "CAUTION"
+    },
+    {
+      "text": "혼다시",
+      "en": "Hondashi (bonito soup stock)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "다시다",
+      "en": "Dashida (beef/anchovy stock powder)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "해물육수",
+      "en": "Seafood broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "해물추출물",
+      "en": "Seafood extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "해물농축액",
+      "en": "Seafood concentrate",
+      "category": "CAUTION"
+    },
+    {
+      "text": "해물맛",
+      "en": "Seafood flavoring",
+      "category": "CAUTION"
+    },
+    {
+      "text": "바지락추출물",
+      "en": "Clam extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "조개추출물",
+      "en": "Shellfish extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "굴추출물",
+      "en": "Oyster extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "굴소스",
+      "en": "Oyster sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "새우추출물",
+      "en": "Shrimp extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "오징어추출물",
+      "en": "Squid extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "멸치액젓",
+      "en": "Anchovy fish sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "까나리액젓",
+      "en": "Sand lance fish sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "참치액젓",
+      "en": "Tuna fish sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "참치액",
+      "en": "Tuna extract / fish sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "액젓",
+      "en": "Fish sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "어간장",
+      "en": "Fish soy sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "피쉬소스",
+      "en": "Fish sauce",
+      "category": "CAUTION"
+    },
+    {
+      "text": "느억맘",
+      "en": "Fish sauce (Nuoc Mam)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "비프스톡",
+      "en": "Beef stock",
+      "category": "CAUTION"
+    },
+    {
+      "text": "비프시즈닝",
+      "en": "Beef seasoning",
+      "category": "CAUTION"
+    },
+    {
+      "text": "포크추출물",
+      "en": "Pork extract",
+      "category": "CAUTION"
+    },
+    {
+      "text": "고기육수",
+      "en": "Meat broth",
+      "category": "CAUTION"
+    },
+    {
+      "text": "육수",
+      "en": "Broth / stock (often meat or anchovy)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "젤라틴",
+      "en": "Gelatin (usually pork/beef)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돈피",
+      "en": "Pork skin (gelatin/collagen source)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "우피",
+      "en": "Beef hide (gelatin source)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "콜라겐",
+      "en": "Collagen (animal/fish derived)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "라드",
+      "en": "Lard (pork fat)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "돈지",
+      "en": "Pork fat (lard)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "우지",
+      "en": "Beef tallow",
+      "category": "CAUTION"
+    },
+    {
+      "text": "코치닐",
+      "en": "Cochineal red dye (insect)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "카민",
+      "en": "Carmine dye (insect)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "키토산",
+      "en": "Chitosan (from shellfish)",
+      "category": "CAUTION"
+    },
+    {
+      "text": "김치찌개",
+      "en": "Kimchi stew",
+      "category": "CAUTION",
+      "note": "Usually made with pork or tuna + anchovy broth"
+    },
+    {
+      "text": "된장찌개",
+      "en": "Soybean paste stew",
+      "category": "CAUTION",
+      "note": "Often uses anchovy broth, clams, or beef"
+    },
+    {
+      "text": "순두부찌개",
+      "en": "Soft tofu stew",
+      "category": "CAUTION",
+      "note": "Usually contains clams, pork, or anchovy broth"
+    },
+    {
+      "text": "청국장찌개",
+      "en": "Fermented soybean stew",
+      "category": "CAUTION",
+      "note": "Often uses anchovy broth or pork"
+    },
+    {
+      "text": "김치볶음밥",
+      "en": "Kimchi fried rice",
+      "category": "CAUTION",
+      "note": "Often contains ham, bacon, or pork + fish-sauce kimchi"
+    },
+    {
+      "text": "김치전",
+      "en": "Kimchi pancake",
+      "category": "CAUTION",
+      "note": "Kimchi usually contains fish sauce / salted shrimp"
+    },
+    {
+      "text": "김치만두",
+      "en": "Kimchi dumplings",
+      "category": "CAUTION",
+      "note": "Usually contains minced pork as well as kimchi"
+    },
+    {
+      "text": "배추김치",
+      "en": "Napa cabbage kimchi",
+      "category": "CAUTION",
+      "note": "Usually contains fish sauce / salted shrimp"
+    },
+    {
+      "text": "김치",
+      "en": "Kimchi",
+      "category": "CAUTION",
+      "note": "Typically seasoned with fish sauce / salted shrimp"
+    },
+    {
+      "text": "떡볶이",
+      "en": "Tteokbokki (spicy rice cakes)",
+      "category": "CAUTION",
+      "note": "Usually includes fish cakes (어묵) & anchovy broth"
+    },
+    {
+      "text": "라볶이",
+      "en": "Rabokki (ramen + rice cakes)",
+      "category": "CAUTION",
+      "note": "Usually includes fish cakes & anchovy broth"
+    },
+    {
+      "text": "김밥",
+      "en": "Gimbap (seaweed rice roll)",
+      "category": "CAUTION",
+      "note": "Usually contains ham & imitation crab stick unless requested without"
+    },
+    {
+      "text": "비빔밥",
+      "en": "Bibimbap",
+      "category": "CAUTION",
+      "note": "Often topped with minced beef — ask '고기 빼주세요' (no meat)"
+    },
+    {
+      "text": "돌솥비빔밥",
+      "en": "Hot stone-pot bibimbap",
+      "category": "CAUTION",
+      "note": "Often includes minced beef"
+    },
+    {
+      "text": "칼국수",
+      "en": "Kalguksu (knife-cut noodle soup)",
+      "category": "CAUTION",
+      "note": "Usually anchovy, clam, or chicken broth"
+    },
+    {
+      "text": "잔치국수",
+      "en": "Banquet noodle soup",
+      "category": "CAUTION",
+      "note": "Typically served in anchovy broth"
+    },
+    {
+      "text": "비빔국수",
+      "en": "Spicy mixed noodles",
+      "category": "CAUTION",
+      "note": "Check sauce/toppings for meat or fish"
+    },
+    {
+      "text": "물냉면",
+      "en": "Cold buckwheat noodles in broth",
+      "category": "CAUTION",
+      "note": "Usually beef broth + a slice of beef/pork"
+    },
+    {
+      "text": "비빔냉면",
+      "en": "Spicy cold buckwheat noodles",
+      "category": "CAUTION",
+      "note": "May include a slice of beef/pork or beef broth"
+    },
+    {
+      "text": "냉면",
+      "en": "Cold buckwheat noodles",
+      "category": "CAUTION",
+      "note": "Usually uses beef broth and/or sliced meat"
+    },
+    {
+      "text": "막국수",
+      "en": "Buckwheat noodles",
+      "category": "CAUTION",
+      "note": "Broth may be beef or dongchimi (radish)"
+    },
+    {
+      "text": "수제비",
+      "en": "Hand-torn noodle soup",
+      "category": "CAUTION",
+      "note": "Usually anchovy or clam broth"
+    },
+    {
+      "text": "우동",
+      "en": "Udon noodle soup",
+      "category": "CAUTION",
+      "note": "Typically uses bonito/anchovy broth and fish cake"
+    },
+    {
+      "text": "라면",
+      "en": "Ramyun (instant noodles)",
+      "category": "CAUTION",
+      "note": "Broth powder often contains beef, pork, or seafood extract"
+    },
+    {
+      "text": "라멘",
+      "en": "Japanese ramen",
+      "category": "CAUTION",
+      "note": "Usually pork/chicken broth and chashu pork"
+    },
+    {
+      "text": "짜장면",
+      "en": "Jjajangmyeon (black bean noodles)",
+      "category": "CAUTION",
+      "note": "Almost always cooked with diced pork"
+    },
+    {
+      "text": "자장면",
+      "en": "Jjajangmyeon (black bean noodles)",
+      "category": "CAUTION",
+      "note": "Almost always cooked with diced pork"
+    },
+    {
+      "text": "간짜장",
+      "en": "Stir-fried black bean noodles",
+      "category": "CAUTION",
+      "note": "Almost always cooked with diced pork"
+    },
+    {
+      "text": "잡채",
+      "en": "Japchae (glass noodles)",
+      "category": "CAUTION",
+      "note": "Often contains strips of beef or pork"
+    },
+    {
+      "text": "만두국",
+      "en": "Dumpling soup",
+      "category": "CAUTION",
+      "note": "Dumplings usually contain pork; broth is beef/anchovy"
+    },
+    {
+      "text": "떡만두국",
+      "en": "Rice cake & dumpling soup",
+      "category": "CAUTION",
+      "note": "Usually pork dumplings in beef/anchovy broth"
+    },
+    {
+      "text": "떡국",
+      "en": "Rice cake soup",
+      "category": "CAUTION",
+      "note": "Usually made with beef or anchovy broth"
+    },
+    {
+      "text": "만두",
+      "en": "Mandu (dumplings)",
+      "category": "CAUTION",
+      "note": "Usually filled with pork unless marked vegetable (야채)"
+    },
+    {
+      "text": "미역국",
+      "en": "Seaweed soup",
+      "category": "CAUTION",
+      "note": "Usually cooked with beef, clams, or mussels"
+    },
+    {
+      "text": "콩나물국밥",
+      "en": "Bean sprout rice soup",
+      "category": "CAUTION",
+      "note": "Usually uses anchovy broth and sometimes dried squid"
+    },
+    {
+      "text": "콩나물국",
+      "en": "Bean sprout soup",
+      "category": "CAUTION",
+      "note": "Often uses anchovy broth"
+    },
+    {
+      "text": "마라탕",
+      "en": "Malatang hotpot",
+      "category": "CAUTION",
+      "note": "Broth base is often beef/pork bone — check if veg base available"
+    },
+    {
+      "text": "샤브샤브",
+      "en": "Shabu-shabu hotpot",
+      "category": "CAUTION",
+      "note": "Usually served with beef/pork & meat/bonito broth"
+    },
+    {
+      "text": "카레",
+      "en": "Curry",
+      "category": "CAUTION",
+      "note": "Check for meat chunks or beef/chicken stock"
+    },
+    {
+      "text": "계란후라이",
+      "en": "Fried egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "계란말이",
+      "en": "Rolled omelet (egg)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "계란찜",
+      "en": "Steamed egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "계란분말",
+      "en": "Egg powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "계란",
+      "en": "Egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "달걀",
+      "en": "Egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "난류",
+      "en": "Eggs (allergen)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "전란액",
+      "en": "Liquid whole egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "전란",
+      "en": "Whole egg",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "난백액",
+      "en": "Liquid egg white",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "난백",
+      "en": "Egg white",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "난황액",
+      "en": "Liquid egg yolk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "난황분",
+      "en": "Egg yolk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "난황",
+      "en": "Egg yolk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "알부민",
+      "en": "Albumin (egg protein)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "마요네즈",
+      "en": "Mayonnaise (contains egg)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "오므라이스",
+      "en": "Omurice (egg omelet)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "탈지분유",
+      "en": "Skim milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "전지분유",
+      "en": "Whole milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "혼합분유",
+      "en": "Mixed milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "분유",
+      "en": "Milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "밀크파우더",
+      "en": "Milk powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "생우유",
+      "en": "Fresh milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "우유지",
+      "en": "Milk fat",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "우유",
+      "en": "Milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "원유",
+      "en": "Raw milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "유청단백",
+      "en": "Whey protein (dairy)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "유청분말",
+      "en": "Whey powder (dairy)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "유청",
+      "en": "Whey (dairy)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "카제인나트륨",
+      "en": "Sodium caseinate (dairy)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "카제인",
+      "en": "Casein (milk protein)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "유크림",
+      "en": "Dairy cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "생크림",
+      "en": "Fresh dairy cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "휘핑크림",
+      "en": "Whipped cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "가공버터",
+      "en": "Processed butter",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "무염버터",
+      "en": "Unsalted butter",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "가염버터",
+      "en": "Salted butter",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "버터오일",
+      "en": "Butter oil",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "버터",
+      "en": "Butter",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "크림치즈",
+      "en": "Cream cheese",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "체다치즈",
+      "en": "Cheddar cheese",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "치즈분말",
+      "en": "Cheese powder",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "모짜렐라",
+      "en": "Mozzarella cheese",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "파마산",
+      "en": "Parmesan cheese",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "치즈",
+      "en": "Cheese",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "요거트",
+      "en": "Yogurt",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "요구르트",
+      "en": "Yogurt",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "가당연유",
+      "en": "Sweetened condensed milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "연유",
+      "en": "Condensed milk",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "유당",
+      "en": "Lactose (milk sugar)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "유지방",
+      "en": "Milk fat",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "아이스크림",
+      "en": "Ice cream",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "사양벌꿀",
+      "en": "Honey",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "아카시아꿀",
+      "en": "Acacia honey",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "야생화꿀",
+      "en": "Wildflower honey",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "벌꿀",
+      "en": "Honey",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "밀랍",
+      "en": "Beeswax",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "로열젤리",
+      "en": "Royal jelly (bee)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "프로폴리스",
+      "en": "Propolis (bee)",
+      "category": "DAIRY_EGG"
+    },
+    {
+      "text": "꿀",
+      "en": "Honey",
+      "category": "DAIRY_EGG",
+      "exactToken": true
+    }
+  ]
+}

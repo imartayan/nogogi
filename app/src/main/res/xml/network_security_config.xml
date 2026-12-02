@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Food Safety Korea Open API serves JSON over plain HTTP -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">openapi.foodsafetykorea.go.kr</domain>
+    </domain-config>
+</network-security-config>
