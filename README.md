@@ -36,7 +36,7 @@ Scanning runs locally on-device:
 
 ## Building from source
 
-Requires **JDK 21** and the **Android SDK** (`platforms/android-34`, `build-tools/35.0.0`).
+Requires **JDK 21** and the **Android SDK**.
 
 ```bash
 # Run unit tests and build the debug APK
