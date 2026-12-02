@@ -1,15 +1,17 @@
 # NoGogi
 
-> **Experimental:** This app is still early and its ingredient dictionaries are not exhaustive. Words may be missing or misclassified, and OCR can misread small or curved text. Always double-check labels yourself if you have strict dietary needs or allergies. If you spot a missing ingredient or an inaccurate match, please [open an issue](https://github.com/imartayan/nogogi/issues).
+<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://app/%7B%22id%22%3A%22com.nogogi.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fimartayan%2Fnogogi%22%2C%22author%22%3A%22imartayan%22%2C%22name%22%3A%22NoGogi%22%7D"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54"></a>
 
 NoGogi is an offline Android app for checking ingredient lists and restaurant menus for vegetarian and vegan diets. Point your camera at a label or menu (or share an image from another app) to highlight meat, fish, broth, gelatin, dairy, and egg ingredients directly on the photo.
 
 It supports **Korean** and **Japanese** (with optional offline translation to English), and automatically recognizes **English, French, German, and Spanish**.
 
+> **Experimental:** This app is still early and its ingredient dictionaries are not exhaustive. Words may be missing or misclassified, and OCR can misread small or curved text. Always double-check labels yourself if you have strict dietary needs or allergies. If you spot a missing ingredient or an inaccurate match, please [open an issue](https://github.com/imartayan/nogogi/issues).
+
 ## Download
 
-1. Download the latest `NoGogi-*-arm64.apk` from [GitHub Releases](https://github.com/imartayan/nogogi/releases/latest) (requires Android 8.0+ on an `arm64-v8a` phone).
-2. Open the APK on your phone and allow installing from your browser/Files app when prompted. (For automatic updates, you can also track this repo in [Obtainium](https://obtainium.imranr.dev/).)
+1. Tap the **Get it on Obtainium** badge above for automatic updates, or download the latest `NoGogi-*-arm64.apk` manually from [GitHub Releases](https://github.com/imartayan/nogogi/releases/latest) (requires Android 8.0+ on an `arm64-v8a` phone).
+2. Open the APK on your phone and allow installing from your browser/Files app when prompted.
 3. Open NoGogi while on Wi-Fi and tap the download icon next to `KR→EN` (and `JP→EN` if needed) to grab the offline translation packs (~30 MB each). Once downloaded, the icon disappears and scanning works fully offline.
 
 ## What it does
