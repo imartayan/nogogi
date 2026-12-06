@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Scanner viewfinder corner brackets -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.5,44 L33.5,39.5 A6,6 0 0,1 39.5,33.5 L44,33.5 M64,33.5 L68.5,33.5 A6,6 0 0,1 74.5,39.5 L74.5,44 M74.5,64 L74.5,68.5 A6,6 0 0,1 68.5,74.5 L64,74.5 M44,74.5 L39.5,74.5 A6,6 0 0,1 33.5,68.5 L33.5,64"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.7" />
+
+    <!-- Botanical leaf with transparent central vein cutout -->
+    <group
+        android:scaleX="0.9"
+        android:scaleY="0.9"
+        android:translateX="54.2"
+        android:translateY="53.8">
+        <path
+            android:fillColor="#000000"
+            android:pathData="M13.8,-13.8 C3.2,-15.2 -6.8,-10.2 -10.2,-1.2 C-11.9,3.2 -11.3,6.9 -9.5,8.7 Q-0.7,0.8 7.9,-7.8 Q11.2,-11.0 13.8,-13.8 Z" />
+        <path
+            android:fillColor="#000000"
+            android:pathData="M13.8,-13.8 C15.2,-3.8 11.2,5.6 2.2,9.6 C-1.9,11.5 -5.7,11.6 -7.9,10.1 Q0.8,2.6 9.0,-6.7 Q11.7,-10.0 13.8,-13.8 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M-13.2,13.6 Q-10.8,11.3 -8.7,9.4"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.8" />
+    </group>
+</vector>

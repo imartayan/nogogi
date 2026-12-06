@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512">
+  <defs>
+    <clipPath id="squircle">
+      <rect x="18" y="18" width="72" height="72" rx="18" ry="18" />
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2FAF2" />
+      <stop offset="100%" stop-color="#D2EAD6" />
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="32" cy="28" r="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.60" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <!-- Soft sage background -->
+    <rect x="0" y="0" width="108" height="108" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="108" height="108" fill="url(#bgGlow)" />
+
+    <!-- Subtle inner viewfinder tint -->
+    <rect x="35.2" y="35.2" width="37.6" height="37.6" rx="5" fill="#165022" fill-opacity="0.075" />
+
+    <!-- Scanner viewfinder corner brackets -->
+    <path
+      d="M33.5,44 L33.5,39.5 A6,6 0 0,1 39.5,33.5 L44,33.5 M64,33.5 L68.5,33.5 A6,6 0 0,1 74.5,39.5 L74.5,44 M74.5,64 L74.5,68.5 A6,6 0 0,1 68.5,74.5 L64,74.5 M44,74.5 L39.5,74.5 A6,6 0 0,1 33.5,68.5 L33.5,64"
+      fill="none"
+      stroke="#2E8C46"
+      stroke-width="3.7"
+      stroke-linecap="round"
+      stroke-linejoin="round" />
+
+    <!-- Sculpted two-tone botanical leaf -->
+    <g transform="translate(54.2, 53.8) scale(0.9)">
+      <path
+        fill="#165022"
+        d="M13.8,-13.8 C3.2,-15.2 -6.8,-10.2 -10.2,-1.2 C-11.9,3.2 -11.3,6.9 -9.5,8.7 Q-0.7,0.8 7.9,-7.8 Q11.2,-11.0 13.8,-13.8 Z" />
+      <path
+        fill="#2E8C46"
+        d="M13.8,-13.8 C15.2,-3.8 11.2,5.6 2.2,9.6 C-1.9,11.5 -5.7,11.6 -7.9,10.1 Q0.8,2.6 9.0,-6.7 Q11.7,-10.0 13.8,-13.8 Z" />
+      <path
+        fill="none"
+        stroke="#165022"
+        stroke-width="2.8"
+        stroke-linecap="round"
+        d="M-13.2,13.6 Q-10.8,11.3 -8.7,9.4" />
+    </g>
+  </g>
+
+  <!-- Subtle edge hairline so light sage stays crisp on white backgrounds -->
+  <rect
+    x="18.5"
+    y="18.5"
+    width="71"
+    height="71"
+    rx="17.5"
+    ry="17.5"
+    fill="none"
+    stroke="#165022"
+    stroke-opacity="0.12"
+    stroke-width="1" />
+</svg>

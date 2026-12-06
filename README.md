@@ -1,4 +1,4 @@
-# NoGogi
+# <img src="docs/icon.svg" alt="NoGogi" width="42" align="absmiddle"> NoGogi
 
 <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.nogogi.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fimartayan%2Fnogogi%22%2C%22author%22%3A%22imartayan%22%2C%22name%22%3A%22NoGogi%22%7D"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54"></a>
 

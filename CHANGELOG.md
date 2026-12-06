@@ -4,6 +4,9 @@ All notable changes to NoGogi are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Redesigned adaptive app icon (scanner viewfinder + two-tone botanical leaf on soft sage) with Android 13+ Material You monochrome support.
+
 ## [1.0.2] - 2026-12-06
 
 ### Changed
