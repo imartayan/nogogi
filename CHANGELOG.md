@@ -4,6 +4,8 @@ All notable changes to NoGogi are documented in this file.
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-06
+
 ### Changed
 - Updated Kotlin Compose plugin (`2.5.0`), Jetpack Compose BOM (`2026.12.00`), AndroidX Core (`1.19.1`), Activity Compose (`1.13.0`), Lifecycle (`2.11.1`), ExifInterface (`1.4.2`), and Kotlin Coroutines (`1.11.0`).
 - Updated GitHub Actions workflows (`checkout` v7, `setup-java` v6, `setup-gradle` v6, `action-gh-release` v3).
